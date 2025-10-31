@@ -1,0 +1,9 @@
+{
+    "angular-schematics.schematicsDefaultOptions": {
+        "angular-*": {
+            "skipStyle": true,
+            "externalTemplate": true
+        }
+    },
+    "liveServer.settings.multiRootWorkspaceName": "01-fundamentos"
+}
